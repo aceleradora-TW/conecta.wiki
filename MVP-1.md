@@ -1,1 +1,1 @@
-métodos usados
+features (quadro)
