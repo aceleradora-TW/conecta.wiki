@@ -1,7 +1,9 @@
 **Reunião 24/05**
 
 1.Email para Famecos: Enviado.
+
 2.Podemos testar o modelo de “Sobre” em tópicos? Podemos.
+
 3.Novos dados das estruturas de pesquisa: Enviar modelo do banco por email para inserir dados no padrão correto.
 
 História #6:
