@@ -6,7 +6,8 @@
 
 3.Novos dados das estruturas de pesquisa: Enviar modelo do banco por email para inserir dados no padrão correto.
 
-História #6:
+**História #6:**
+
 Exibir todas as empresas que tenham avaliação igual ou maior de 3.
  Significado dos numeros:
 1) N/A - não aplica
@@ -18,15 +19,18 @@ Exibir todas as empresas que tenham avaliação igual ou maior de 3.
 Quando pesquisado por segmento: colocar segmentos pesquisado no card.
 Padronizar rating 1 a 6
 
-História #7:
+**História #7:**
+
 1) Mandar o "Sobre" por email para Clarice conferir o texto 
 2) Layout: Criar layout enquanto a Famecos não envia o definitivo.
 
-Problemas encontrados:
+**Problemas encontrados:**
+
 1) Dificuldade de comparação visual das competências das empresas em primeira vista
 2) Dificuldade de localização de empresas com grau de competências específicas
 
-Tarefas para o MVP 2:
+**Tarefas para o MVP 2:**
+
 1) Encontrar ideias;
 2) Dashbord Tecnocpuc;
 3) Login de empresas;
