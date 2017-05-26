@@ -6,7 +6,7 @@
 
 3.Novos dados das estruturas de pesquisa: Enviar modelo do banco por email para inserir dados no padrão correto.
 
-**História #6:**
+**História #6:**https://github.com/aceleradora11/Conecta/issues/6
 
 Exibir todas as empresas que tenham avaliação igual ou maior de 3.
  Significado dos numeros:
@@ -19,7 +19,7 @@ Exibir todas as empresas que tenham avaliação igual ou maior de 3.
 Quando pesquisado por segmento: colocar segmentos pesquisado no card.
 Padronizar rating 1 a 6
 
-**História #7:**
+**História #7:**https://github.com/aceleradora11/Conecta/issues/7
 
 1) Mandar o "Sobre" por email para Clarice conferir o texto 
 2) Layout: Criar layout enquanto a Famecos não envia o definitivo.
@@ -35,14 +35,6 @@ Padronizar rating 1 a 6
 2) Dashbord Tecnocpuc;
 3) Login de empresas;
 4) A empresas poderem gerir seu próprio perfil.
-
-
-
-Link para as histórias:
-
-https://github.com/aceleradora11/Conecta/issues/7
-
-https://github.com/aceleradora11/Conecta/issues/6
 
 
 <br><br><br>
@@ -84,19 +76,19 @@ Diego da Real Network
 
 Mais alguém da DBServer (incerto)
  
-**História #4:**
+**História #4:**https://github.com/aceleradora11/Conecta/issues/4
 
 Ok
 
-**História #5:** 
+**História #5:**https://github.com/aceleradora11/Conecta/issues/5
 
 1)Reconsiderar a adição do 'ver mais'
 
 2)Seria interessante mudar a persona da Clarice
 
-Link para as histórias:
 
-https://github.com/aceleradora11/Conecta/issues/5
 
-https://github.com/aceleradora11/Conecta/issues/4
+
+
+
 
