@@ -39,6 +39,7 @@ Padronizar rating 1 a 6
 
 
 Link para as histórias:
+
 https://github.com/aceleradora11/Conecta/issues/7
 
 https://github.com/aceleradora11/Conecta/issues/6
