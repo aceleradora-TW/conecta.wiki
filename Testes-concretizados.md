@@ -2,7 +2,7 @@
 
 Estamos testando um protótipo de um projeto que está sendo desenvolvido pela equipe do Centro de Inovação da Microsoft. Você não será avaliado em momento algum, pois o que queremos validar é o funcionamento da plataforma. Faremos algumas perguntas e gostaríamos que falasse em voz alta tudo o que pensar durante o processo: sendo crítica ou sugestão, sinta-se a vontade para comentar conosco.
 
-*Home*
+**Home**
 
 Pergunta: Baseado nas informações desta página, o que você entende como finalidade da plataforma?
 
@@ -16,7 +16,7 @@ Tarefa: Suponha que você é uma empresa e possui uma demanda de “desenvolvime
 
 Pergunta: Por que optou por essa forma de busca?
 
-*Cards*
+**Cards**
 
 Pergunta: O que você entende como finalidade da página atual?
 
@@ -26,7 +26,7 @@ Tarefa: Você precisa entrar em contato com ela.
 
 Pergunta: Por que você entraria em contato dessa forma?
 
-*Modal*
+**Modal**
 
 Tarefa: Envie uma mensagem para a possível parceria.
 
@@ -35,7 +35,7 @@ Pergunta: Você enviaria essa mensagem pronta? Ou editaria ela e enviaria?
 Pergunta: O que você acredita que aconteceu depois de clicar em Enviar?
 
 
-*Geral*
+**Geral**
 
 Pergunta: O site atendeu suas necessidades de acordo com o contexto proposto?
 
