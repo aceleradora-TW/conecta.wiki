@@ -35,3 +35,9 @@ Padronizar rating 1 a 6
 2) Dashbord Tecnocpuc;
 3) Login de empresas;
 4) A empresas poderem gerir seu próprio perfil.
+
+
+
+Link para as histórias:
+https://github.com/aceleradora11/Conecta/issues/7
+https://github.com/aceleradora11/Conecta/issues/6
