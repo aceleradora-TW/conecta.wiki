@@ -1,4 +1,4 @@
-<h2>**Reunião 24/05**</h2>
+<h2>Reunião 24/05</h2>
 
 1.Email para Famecos: Enviado.
 
@@ -48,7 +48,7 @@ https://github.com/aceleradora11/Conecta/issues/6
 <br><br><br>
 
 
-<h2>**Reunião 05/05**</h2>
+<h2>Reunião 05/05</h2>
 
 **Alterações a fazer no protótipo:**
  
