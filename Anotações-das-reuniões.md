@@ -46,28 +46,42 @@ https://github.com/aceleradora11/Conecta/issues/6
 
 
 
+
+
 **Reunião 05/05**
 
 **Alterações a fazer no protótipo:**
  
 1)[Index] Inserir uma forma de retornar a Home.
+
 2)[Index] Revisar a fonte do Sobre.
+
 3)[Index] Alterar o texto para "no ecossistema TECNOPUC".
+
 4)[Index] Tirar vírgula do "Centro de Inovação, Microsoft".
+
 5)[Cards] Destacar a competência buscada sobre as demais.
+
 6)[Cards] Destacar a ordenação.
+
 7)[Cards] Revisar o botão Enviar (mudar o nome, talvez).
+
 8)[Cards] Avaliações (estrelas) PARA a competência.
+
 9)[Modal] Colocar no máximo 2 dias para a empresa entrar em contato.
  
 **Sugestões:**
+
 1) Filtro na lateral do site na página dos cards (AIRBNB).
+
 2) Colocar as áreas do  TECNOPUC no filtro de categorias.
  
 **Empresas para realizar os testes:**
 
 Winnova
+
 Diego da Real Network
+
 Mais alguém da DBServer (incerto)
  
 **História #4:**
@@ -77,6 +91,7 @@ Ok
 **História 5:** 
 
 1)Reconsiderar a adição do 'ver mais'
+
 2)Seria interessante mudar a persona da Clarice
 
 Link para as histórias:
