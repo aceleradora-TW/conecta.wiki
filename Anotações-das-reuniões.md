@@ -1,4 +1,4 @@
-**Reunião 24/05**
+<h2>**Reunião 24/05**</h2>
 
 1.Email para Famecos: Enviado.
 
@@ -45,10 +45,10 @@ https://github.com/aceleradora11/Conecta/issues/7
 https://github.com/aceleradora11/Conecta/issues/6
 
 
+<br><br><br>
 
 
-
-**Reunião 05/05**
+<h2>**Reunião 05/05**</h2>
 
 **Alterações a fazer no protótipo:**
  
@@ -88,7 +88,7 @@ Mais alguém da DBServer (incerto)
 
 Ok
 
-**História 5:** 
+**História #5:** 
 
 1)Reconsiderar a adição do 'ver mais'
 
