@@ -1,1 +1,1 @@
-Welcome to the conecta wiki!
+Welcome to the Conecta wiki!
