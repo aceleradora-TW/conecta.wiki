@@ -1,1 +1,1 @@
-(scrum, xp)
+![ImageKanban](https://drive.google.com/file/d/0Bw-7CnqzEqNjTzNKOG5hWU12SUE/view?usp=sharing)
