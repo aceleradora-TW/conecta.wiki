@@ -1,1 +1,1 @@
-foto 
+![ImageValidationBoard](https://drive.google.com/file/d/0Bw-7CnqzEqNjclVBcHVvTldUN2s/view?usp=sharing)
