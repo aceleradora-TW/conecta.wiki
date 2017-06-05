@@ -1,3 +1,16 @@
+<h2>Reunião 31/05</h2>
+
+1. Enviar link oficila do site;
+2. Alterar "slogan" do site para ficar mais explícito o objetivo do site;
+3. Dividir o "sobre" para ficar mais compreensível;
+4. Adcionar a logo das estruturas de pesquisa na página inicial assim que nos enviarem;
+5. Estruturas de pesquisa não possuem CNPJ;
+6. CNPJ no cadastro das empresas é interessante, mas não é obrigatório;
+7. Adicionar a listagem das empresas e das estruturas de pesquisa na página inicial;
+8. Colocar uma busca por necessitade é viavél, porém não é prioridade;
+
+<br><br><br>
+
 <h2>Reunião 24/05</h2>
 
 1.Email para Famecos: Enviado.
@@ -36,9 +49,7 @@ Padronizar rating 1 a 6
 3) Login de empresas;
 4) A empresas poderem gerir seu próprio perfil.
 
-
 <br><br><br>
-
 
 <h2>Reunião 05/05</h2>
 
