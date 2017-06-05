@@ -51,6 +51,39 @@ Padronizar rating 1 a 6
 
 <br><br><br>
 
+<h2>Reunião 17/05</h2>
+
+**Histórias**
+
+#6 | Ok
+#7 | Ok
+#8 | Reformular a história: mudar o quero para algo mais descritivo (ex: "encontrar parcerias a partir das competências agrupadas")
+
+**Layout**
+
+Everton vai buscar informações na FAMECOS sobre o design de um novo layout e entrará em contato. Caso não haja retorno, iremos usar o layout que foi feito no protótipo.
+Precisamos de um prazo para este retorno da FAMECOS (o quanto antes, melhor).
+
+**FALTA A INFORMAÇÃO DE CONTATO E DESCRIÇÃO DAS EMPRESAS**
+
+Precisamos de um prazo para a entrega destas informações.
+
+
+**ATUALIZAÇÃO DAS INFORMAÇÕES NA PLATAFORMA**
+
+A atualização poderá ser feito pelo usuário e pela pessoa responsável pela manutenção da plataforma.
+
+
+**PRECISAMOS IMPORTAR A AUTOAVALIAÇÃO DAS EMPRESAS PARA A PLATAFORMA?**
+
+Sim, porém isto não será um critério de ordenação neste primeiro momento.
+
+
+
+
+
+<br><br><br>
+
 <h2>Reunião 05/05</h2>
 
 **Alterações a fazer no protótipo:**
