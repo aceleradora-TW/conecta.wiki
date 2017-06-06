@@ -1,8 +1,8 @@
-<h3>Poc conecta 3</h3>
+<h2>Poc conecta 3</h2>
 
 Estamos testando um protótipo de um projeto que está sendo desenvolvido pela equipe do Centro de Inovação da Microsoft. Você não será avaliado em momento algum, pois o que queremos validar é o funcionamento da plataforma. Faremos algumas perguntas e gostaríamos que falasse em voz alta tudo o que pensar durante o processo: sendo crítica ou sugestão, sinta-se a vontade para comentar conosco.
  
-**Home**
+<h3>Home</h3>
  
 Pergunta: Baseado nas informações desta página, o que você entende como finalidade da plataforma?
  
@@ -12,7 +12,7 @@ Explicação: O Conecta é um sistema web o qual fomenta parcerias entre empresa
  
 Tarefa: Suponha que você é uma empresa e gostaria de fazer um cadastro em nossa plataforma para expandir seus negócios.
  
-**Cadastro**
+<h3>Cadastro</h3>
  
 (NO FIM DO CADASTRO)
  
@@ -26,11 +26,11 @@ Pergunta: O que você achou do visual? Mudaria algo?
 
 <br><br><br>
 
-<h3>Poc conecta 2</h3>
+<h2>Poc conecta 2</h2>
 
 Estamos testando um protótipo de um projeto que está sendo desenvolvido pela equipe do Centro de Inovação da Microsoft. Você não será avaliado em momento algum, pois o que queremos validar é o funcionamento da plataforma. Faremos algumas perguntas e gostaríamos que falasse em voz alta tudo o que pensar durante o processo: sendo crítica ou sugestão, sinta-se a vontade para comentar conosco.
 
-**Home**
+<h3>Home</h3>
 
 Pergunta: Baseado nas informações desta página, o que você entende como finalidade da plataforma?
 
@@ -44,7 +44,7 @@ Tarefa: Suponha que você é uma empresa e possui uma demanda de “desenvolvime
 
 Pergunta: Por que optou por essa forma de busca?
 
-**Cards**
+<h3>Cards</h3>
 
 Pergunta: O que você entende como finalidade da página atual?
 
@@ -54,7 +54,7 @@ Tarefa: Você precisa entrar em contato com ela.
 
 Pergunta: Por que você entraria em contato dessa forma?
 
-**Modal**
+<h3>Modal</h3>
 
 Tarefa: Envie uma mensagem para a possível parceria.
 
@@ -63,7 +63,7 @@ Pergunta: Você enviaria essa mensagem pronta? Ou editaria ela e enviaria?
 Pergunta: O que você acredita que aconteceu depois de clicar em Enviar?
 
 
-**Geral**
+<h3>Geral</h3>
 
 Pergunta: O site atendeu suas necessidades de acordo com o contexto proposto?
 
@@ -82,14 +82,14 @@ Pergunta: Na sua opinião, qual a relação da plataforma com o TecnoPUC?
 
 <br><br><br>
 
-<h3>Poc conecta 1</h3>
+<h2>Poc conecta 1</h2>
 
-**ROTEIRO TESTE - TEXTO CORRIDO**
+<h3>ROTEIRO TESTE - TEXTO CORRIDO</h3>
  
 Bom dia/tarde, nós trabalhamos no Centro de Inovação da Microsoft. E estamos desenvolvendo um projeto chamado Conecta, que é um sistema web, do qual fomenta parcerias entre empresas com base em suas necessidades. Como ele ainda está sendo desenvolvido, nós estamos em fase de teste, e gostaríamos da sua opinião sobre o produto. Esta sessão não durará mais do que 10 minutos.
 Irei pedir para você pensar em voz alta os determinados passos que você irá seguir, para analisarmos o nível de praticidade do site.
  
-**CONTEXTO DO TESTE**
+<h3>CONTEXTO DO TESTE</h3>
  
 Imagine que você tem uma empresa que necessita de um fornecedor para que vocês consigam realizar um novo projeto de desenvolvimento web.
 Suponha que você se cadastrou no Conecta com os dados básicos de sua empresa e já está logada no sistema. Gostaríamos que, dentro dele, você conseguisse encontrar a solução de sua necessidade, seguindo os determinados passos:
@@ -102,7 +102,7 @@ Suponha que você se cadastrou no Conecta com os dados básicos de sua empresa e
 3. Como você faria para entrar em contato com essa empresa.
  
  
-**PERGUNTAS FINAIS**
+<h3>PERGUNTAS FINAIS</h3>
  
 Sentiu falta de alguma coisa na página? (as 2 páginas)
 A plataforma foi simples de navegar?
