@@ -1,3 +1,61 @@
+<h2>Reunião 07/06</h2>
+
+<h3>MVP2</h3>
+
+**Admin**
+1. Login
+1. Gerenciar conta usuarios
+1. CRUD
+1. Ativar/Desativar empresas
+1. Enviar convites
+
+**Empresa/Estruturas de Pesquisa**
+1. Login
+1. Atualizar cadastro (dados do usuário, contatos do usuário, cadastro das competências)
+1. Auto-avaliação
+
+
+<h3>Resultados da pesquisa / Cards</h3>
+
+1. Layout validado.
+1. Está faltando: 
+	1. Contato direto (botão mágico)
+ 	1. Contato da empresa e responsável
+ 	1. Seta que indique que as competências são clicáveis e expansíveis para baixo
+
+
+<h3>Slogan não foi validado nos testes</h3>
+
+Conforme acordado com o PO, manteremos o mesmo texto apenas trocando a palavra “Colaboradores” por “Parceiros” enquanto aguardamos o retorno da Famecos.
+ 
+<h3>Sobre não foi validado nos testes</h3>
+Conforme acordado com o PO, manteremos o mesmo texto enquanto aguardamos pelo retorno da Famecos.
+
+
+<h3>Como funciona não foi validado nos testes</h3>
+
+1. Fizemos uma modificação na quarta etapa do “Como funciona”, testamos novamente e recebemos aprovação. O PO também aprovou a nova forma.
+1. "Como funciona" validado.
+
+
+<h3>Botão "Back to top"</h3>
+Botão "Back to top" validado.
+
+
+<h3>Área de Colaboradores não foi validado nos testes</h3>
+
+Utilizamos sugestões de adicionar os logos no lugar do texto dos colaboradores, testamos e foi validado. 
+ 
+**Ação**: O PO se comprometeu a conseguir os logos com fundo transparente para adicionarmos no projeto. Feito isto iremos adicionar os logos na plataforma seguindo uma hierarquia inversa.
+
+
+<h3>Novos testes da plataforma com usuarios reais</h3>
+
+Iremos dar inicio nos testes da plataforma com usuarios reais de empresas do TecnoPuc.
+
+<br><br><br>
+
+
 <h2>Reunião 31/05</h2>
 
 <h3>Questões com P.O.:</h3>
@@ -21,6 +79,7 @@
 3. Adcionar a logo das estruturas de pesquisa na página inicial assim que nos enviarem;
 
 <br><br><br>
+
 
 <h2>Reunião 24/05</h2>
 
@@ -64,6 +123,7 @@ Exibir todas as empresas que tenham avaliação igual ou maior de 3. Significado
 
 <br><br><br>
 
+
 <h2>Reunião 17/05</h2>
 
 <h3>Histórias</h3>
@@ -99,6 +159,7 @@ Precisamos de um prazo para este retorno da FAMECOS (o quanto antes, melhor).
    - Sim, porém isto não será um critério de ordenação neste primeiro momento.
 
 <br><br><br>
+
 
 <h2>Reunião 05/05</h2>
 
