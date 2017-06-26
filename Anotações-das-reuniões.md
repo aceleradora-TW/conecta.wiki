@@ -1,3 +1,143 @@
+<h2>Reunião 21/06</h2>
+
+<h3>Validação de Historias</h3>
+
+**#10** Admin poderá fazer login
+
+Historia validada
+
+
+**#11** Admin poderá listar perfis empresas
+ 
+Historia validada
+
+Obs: Dar destaque maior ao titulo da página (Listagem das instituições cadastradas)
+
+<h3>Mudanças solicitadas na semana anterior</h3>
+
+1. Filtro de pesquisa:
+
+   - Separação de empresas / estruturas de pesquisa
+   - Validado
+
+1. Resultado da busca
+   - Exibir o que foi buscado
+   - Validado
+
+<h3>Será desenvolvido na próxima semana (21 à 28/06)</h3>
+
+**Histórias:**
+
+**#18** Pesquisar estrutura de pesquisa por competência
+
+1. Cenários:
+   - Filtro competências em estruturas de pesquisa;
+      - Habilidades em português seriam as competências;
+   - Listagem mostra competências com match;
+      - Avaliações não são mostradas;
+      - Deixar mais claro que são competências;
+
+**#12** Admin poderá cadastrar empresas
+
+1. Cenários:
+   - Quando eu entrar no sistema com um login de admin, poderei cadastrar empresas.
+1. Tarefas:
+   - Adicionar opção de adicionar uma nova instituição na listagem de empresas
+   - Criar cadastro em 3 passos para empresas.
+   - Criar cadastro em 3 passos para estrutura de pesquisas.
+
+
+**#13** Usuário poderá fazer login (se houver tempo)
+ 
+1. Cenários:
+   - Eu poderei entrar no sistema com um login de empresa.
+   - Eu poderei entrar no sistema com um login de estrutura de pesquisa.
+
+
+**Entrará para nosso backlog a história #19**
+ 
+**#19** Buscar estrutura de pesquisa por segmento (trancada)
+ 
+1. Cenários:
+   - Filtro segmentos em estruturas de pesquisa;
+      - Eixo temático será mapeado para segmento pelo Everton (pendente);
+   - Listagem mostra segmentos com match;
+      - Mesma forma de exibição das empresas;
+
+<h3>Itens pendentes</h3>
+
+1. Logos empresas 
+   - Everton falará com Clarice para mandar e-mail para as empresas solicitando os logos.
+   - Caso as empresas não enviem, pegaremos os logos na internet.
+ 
+1. Logos colaboradores
+   - Everton enviará os logos assim que receber o retorno do Gabriel.
+ 
+1. Dados empresas
+   - Everton encaminhará a tabela via e-mail.
+ 
+1. Planilha com mapeamento de eixo temático e segmento
+   - Everton fará e enviará por e-mail.
+
+<h3>Outras informações</h3>
+ 
+Na tabela de estruturas de pesquisa, apenas os laboratórios e centros serão importados.
+
+<br><br><br>
+
+
+<h2>Reunião 14/06</h2>
+
+<h3>Já desenvolvido</h3>
+
+1. Visual da Página Inicial (Home);
+   - Situação: Ok/Validado;
+
+1. Visual dos Cards das empresas/estruturas de pesquisa;
+   - Situação: Ok/Validado;
+
+1. Botão Contatar empresa (Envia email);
+   - Situação: Ok/Validado;
+
+1. Busca e exibição dos segmentos nos cards;
+   - Situação: Ok/Validado;
+
+1. Listagem da Busca:
+   - Situação: Precisa informar o que foi buscado;
+   - Exemplo: Filtrando Empresas por Segmento Varejo;
+
+1. Filtro da Pesquisa:
+   - Situação: O filtro deve deixar mais claro se a pesquisa é para empresa ou estruturas de pesquisa;
+
+1. Logos para estruturas de pesquisa:
+   - Situação: Atualmente não é necessário a exibição dos logos nos cards(resultado da busca);
+
+
+<h3>Próxima Etapa de desenvolvimento</h3>
+
+**Área de Administrador**
+
+ 1. Pode ser em um link diferente para o acesso. Exemplo: site.com/admin. 
+    - Situação Ok
+
+1. Botão Ativar/Desativar  instituição será feito em uma etapa (semana) posterior
+    - Situação Ok
+
+1. Possibilidade de Ordenar Instituições por nome ou tipo (empresa ou estrutura de pesquisa).
+    - Situação Ok
+
+<h3>Dados necessários para aprimorar a paltaforma</h3>
+
+1. Logos empresas
+1. Completar a tabela das empresas com nome contato, email, telefone, site e descrição.
+
+<h3>Outras informações</h3>
+
+Contato Elizabete da Agt para testes da plataforma.
+
+<br><br><br>
+
+
 <h2>Reunião 07/06</h2>
 
 <h3>MVP2</h3>
@@ -19,9 +159,9 @@
 
 1. Layout validado.
 1. Está faltando: 
-	1. Contato direto (botão mágico)
- 	1. Contato da empresa e responsável
- 	1. Seta que indique que as competências são clicáveis e expansíveis para baixo
+	- Contato direto (botão mágico)
+ 	- Contato da empresa e responsável
+ 	- Seta que indique que as competências são clicáveis e expansíveis para baixo
 
 
 <h3>Slogan não foi validado nos testes</h3>
