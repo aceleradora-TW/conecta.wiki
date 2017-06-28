@@ -2,21 +2,21 @@
 Estamos testando esse projeto que está sendo desenvolvido pela equipe do Centro de Inovação. Você não será avaliado em momento algum, pois o que queremos validar é o funcionamento da plataforma. Faremos algumas perguntas e gostaríamos que falasse em voz alta tudo o que pensar durante o processo: sendo crítica ou sugestão, sinta-se a vontade para comentar conosco.
 
 <h3>Home</h3>
-Pergunta: Baseado nas informações desta página, o que você entende como finalidade da plataforma?
-Explicação: O Conecta é um sistema web o qual fomenta parcerias entre empresas com base em suas necessidades.
-Suponha que você tenha uma empresa e deverá encontrar através da plataforma, alguma empresa ou centro de pesquisa que possa suprir sua necessidade.
-Tarefas
-Busque por alguma competência ou segmento da qual você sente que sua empresa tenha necessidade.
-Escolha a empresa que você acha que atenderia melhor a sua solicitação.
-Entre em contato com ela.
-Filtro da busca 
-Pergunta: De acordo com os campos apresentados, o que você acha que poderia melhorar? Sente falta de algo?
-Pergunta: O que você achou do filtro da busca? Você mudaria algo nele?
-Cards
-Pergunta: O que você achou dos cards? O que mudaria?
-Pergunta: O que você achou das informações contidas nos cards? Mudaria algo?
-Pergunta: O que você achou do contato através da plataforma? 
-Pergunta: Você achou útil a plataforma? Usaria ela na sua empresa?
+<br>Pergunta: Baseado nas informações desta página, o que você entende como finalidade da plataforma?<br>
+<br>Explicação: O Conecta é um sistema web o qual fomenta parcerias entre empresas com base em suas necessidades.</br>
+<br>Suponha que você tenha uma empresa e deverá encontrar através da plataforma, alguma empresa ou centro de pesquisa que possa suprir sua necessidade.</br>
+<h3>Tarefas</h3>
+<br>1.Busque por alguma competência ou segmento da qual você sente que sua empresa tenha necessidade.</br>
+<br>Escolha a empresa que você acha que atenderia melhor a sua solicitação.</br>
+<br>Entre em contato com ela.</br>
+<h3>Filtro da busca</h3> 
+<br>Pergunta: De acordo com os campos apresentados, o que você acha que poderia melhorar? Sente falta de algo?</br>
+<br>Pergunta: O que você achou do filtro da busca? Você mudaria algo nele?</br>
+<h3>Cards</h3>
+<br>Pergunta: O que você achou dos cards? O que mudaria?</br>
+<br>Pergunta: O que você achou das informações contidas nos cards? Mudaria algo?</br>
+<br>Pergunta: O que você achou do contato através da plataforma?</br> 
+<br>Pergunta: Você achou útil a plataforma? Usaria ela na sua empresa?</br>
 
 
 
