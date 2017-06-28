@@ -13,7 +13,7 @@ wget '[COPIED LINK 1.2]' -O research_center_with_competences.csv
 cd ~/  
 rake db:reset  `rake db:seed  
 
-<br><br>
+<br><br><br>
 
 # **Enable extension unaccent in Heroku** 
 
