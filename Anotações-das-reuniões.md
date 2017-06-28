@@ -1,3 +1,37 @@
+<h2>Reunião Conecta 28/06</h2>
+
+<h2>Histórias</h2>
+
+**#13** https://github.com/aceleradora-TW/conecta/issues/33
+<br>Ok.</br>
+
+**#18** https://github.com/aceleradora-TW/conecta/issues/33
+<br>Ok.</br>
+
+Arrumar história #12: Admin poderá cadastrar empresas
+Situação: Colocar campos obrigatórios, deixar mais claro em que passo a pessoa está no cadastro, não poder trocar a aba se estiver faltando preencher os campos obrigatórios.
+Próxima Etapa de desenvolvimento:
+ 
+Empresa poderá visualizar o seu perfil.
+<br>Situação: Ok</br>
+
+Estrutura de pesquisa poderá visualizar o seu perfil.
+<br>Ok.</br>
+
+Empresa e estrtura de pesquisa poderá atualizar o seu cadastro.
+<br>Ok.</br>
+
+
+Dados necessários para aprimorar a plataforma:
+
+-  Preencher planilha com dados das empresas (nome de contato, email, telefone, site e descrição).
+-  Planilha com equivalência de segmentos (empresa e centros de pesquisa)
+
+Outras informações
+
+ - Link do staging: http://conectatw-staging.herokuapp.com/
+
+<br></br>
 <h2>Reunião 21/06</h2>
 
 <h3>Validação de Historias</h3>
