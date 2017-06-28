@@ -1,6 +1,6 @@
 <h2>Reunião Conecta 28/06</h2>
 
-<h2>Histórias</h2>
+<h3>Histórias</h3>
 
 **#13** https://github.com/aceleradora-TW/conecta/issues/33
 <br>Ok.</br>
