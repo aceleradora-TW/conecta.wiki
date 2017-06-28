@@ -2,14 +2,14 @@
 
 <h3>Validação de Historias</h3>
 
-**#10** Admin poderá fazer login
+**#10** Admin poderá fazer login https://github.com/aceleradora-TW/conecta/issues/29
+Ok.
 
-Historia validada
 
 
-**#11** Admin poderá listar perfis empresas
+**#11** Admin poderá listar perfis empresas https://github.com/aceleradora-TW/conecta/issues/31
+Ok.
  
-Historia validada
 
 Obs: Dar destaque maior ao titulo da página (Listagem das instituições cadastradas)
 
