@@ -12,3 +12,14 @@ wget '[COPIED LINK 1.2]' -O company.csv
 wget '[COPIED LINK 1.2]' -O research_center_with_competences.csv
 cd ~/  
 rake db:reset  `rake db:seed  
+
+<br><br>
+
+# **Enable extension unaccent in Heroku** 
+
+```
+$ heroku run bash --app conectatw-dev
+$ pgsql [database url]
+$ create extension unaccent;
+```
+
