@@ -1,5 +1,5 @@
 <h2>Reunião 05/07</h2>
-<br>Novo layout da home (apenas com a busca centralizada): VALIDADO</br>
+Novo layout da home (apenas com a busca centralizada): VALIDADO
 <br>Novo layout dos cards (com o fundo mais escuro): VALIDADO</br>
 <br>Os cards ficarão sem logo, para que não haja conflitos entre as imagens com fundo vazado e branco</br>
  
