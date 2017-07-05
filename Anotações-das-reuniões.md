@@ -1,4 +1,23 @@
-<h2>Reunião Conecta 28/06</h2>
+<h2>Reunião 05/07</h2>
+<br>Novo layout da home (apenas com a busca centralizada): VALIDADO</br>
+<br>Novo layout dos cards (com o fundo mais escuro): VALIDADO</br>
+<br>Os cards ficarão sem logo, para que não haja conflitos entre as imagens com fundo vazado e branco</br>
+ 
+<h3>Tarefas:</h3>
+Arrumar o “filtre por” da maneira mais simples possível (a princípio, com uma mensagem que impedirá a pessoa de buscar até que ela não preencha o “filtre por”).
+<br>Deixar o site o mais usual possível.</br>
+<br>Refatorar o layout.</br>
+<br>Priorizar a busca, em seguida, fazer as alterações necessárias do layout. Caso sobre tempo, concluir as demais histórias.</br>
+ 
+<h3>P.O:</h3>
+Ligará para a Famecos, caso eles não enviem os logos e o layout.
+
+
+
+
+
+
+<h2>Reunião 28/06</h2>
 
 <h3>Histórias</h3>
 
